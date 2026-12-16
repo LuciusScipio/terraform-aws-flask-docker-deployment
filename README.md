@@ -1,10 +1,10 @@
-## Project 2: **Containerized Flask App Deployment on AWS EC2 via Terraform (Infrastructure as Code)**
+## **Containerized Flask App Deployment on AWS EC2 via Terraform (Infrastructure as Code)**
 
 This project establishes a fully automated, scalable workflow to deploy a containerized Python Flask application onto an AWS EC2 instance using **Terraform** as the Infrastructure as Code (IaC) tool. The deployment is orchestrated entirely via a **`user_data`** bootstrapping script, ensuring a repeatable and immutable infrastructure setup.
 
 -----
 
-## 💡 The Problem & Solution
+##  The Problem & Solution
 
 ### **The Problem**
 
@@ -16,7 +16,7 @@ The solution leverages **Docker** to package the application and all its depende
 
 -----
 
-## 🏗️ Architecture Design
+##  Architecture Design
 
 The architecture is designed for simplicity, rapid deployment, and public accessibility.
 
@@ -30,7 +30,7 @@ The core components are:
 
 -----
 
-## 🛠️ Tools & Services Used
+##  Tools & Services Used
 
 | Category | Tool/Service | Purpose in Project |
 | :--- | :--- | :--- |
@@ -44,7 +44,7 @@ The core components are:
 
 -----
 
-## 📈 Value & Metrics
+##  Value & Metrics
 
 | Metric | Detail | Impact |
 | :--- | :--- | :--- |
@@ -54,7 +54,7 @@ The core components are:
 
 -----
 
-## 🚧 Challenges Overcome & Advanced Troubleshooting
+##  Challenges Overcome & Advanced Troubleshooting
 
 The project required advanced shell and Docker troubleshooting upon remote login to perform an application update, demonstrating my ability to debug runtime environments.
 
@@ -72,7 +72,7 @@ The project required advanced shell and Docker troubleshooting upon remote login
 
 -----
 
-## ⚙️ Deployment Instructions
+##  Deployment Instructions
 
 These steps demonstrate how to provision the entire infrastructure stack.
 
